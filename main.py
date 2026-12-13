@@ -46,6 +46,8 @@ def inspect(line: str) -> list[str]:
         smudges.append("two sentences: verdict, then comfort plus keys")
     if "  " in line or line != line.strip():
         smudges.append("double spaces fog the glass")
+    if "again." not in line:
+        smudges.append("end on 'again' — this is not the first morning")
     if not 14 <= len(line.split()) <= 24:
         smudges.append("readable in one bleary glance")
     return smudges
